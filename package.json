@@ -1,0 +1,21 @@
+{
+  "name": "podcast-manager-node-ts",
+  "version": "0.1.0",
+  "description": "Web API de podcasts em vídeo com Node.js e TypeScript, sem frameworks: desafio de projeto da DIO.",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "start:dev": "tsx --env-file-if-exists=.env src/server.ts",
+    "start:watch": "tsx watch --env-file-if-exists=.env src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "dist": "tsup",
+    "start:dist": "npm run dist && node --env-file-if-exists=.env dist/server.js",
+    "test": "node --import tsx --test \"test/**/*.test.ts\""
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "keywords": ["nodejs", "typescript", "web-api", "rest", "dio", "podcast"],
+  "author": "raabesmps",
+  "license": "MIT"
+}
