@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Podcast Manager · podcasts em vídeo</title>
+    <meta name="description" content="Episódios de podcasts em vídeo organizados por categoria." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="/" aria-label="Podcast Manager, início">
+        <span class="logo-mark" aria-hidden="true">◉</span> Podcast<strong>Manager</strong>
+      </a>
+      <form class="search" role="search" id="search-form">
+        <label class="sr-only" for="search">Buscar por nome do podcast</label>
+        <input id="search" type="search" placeholder="Buscar podcast…" autocomplete="off" />
+      </form>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-live="polite"></section>
+
+      <nav class="chips" id="chips" aria-label="Filtrar por categoria"></nav>
+
+      <p class="status" id="status" role="status"></p>
+
+      <div id="rows"></div>
+    </main>
+
+    <dialog class="details" id="details" aria-labelledby="details-title">
+      <div class="details-cover" id="details-cover"></div>
+      <div class="details-body">
+        <p class="eyebrow" id="details-podcast"></p>
+        <h2 id="details-title"></h2>
+        <p class="meta" id="details-meta"></p>
+        <p id="details-description"></p>
+        <ul class="tags" id="details-tags"></ul>
+        <div class="details-actions">
+          <a class="button primary" id="details-watch" target="_blank" rel="noopener">▶ Assistir no YouTube</a>
+          <button class="button" id="details-close" type="button">Fechar</button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="footer">
+      API em Node.js + TypeScript sem frameworks · dados de exemplo fictícios ·
+      <a href="/api/categories">ver JSON</a>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
