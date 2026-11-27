@@ -1,6 +1,6 @@
 {
   "name": "podcast-manager-node-ts",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Web API de podcasts em vídeo com Node.js e TypeScript, sem frameworks: desafio de projeto da DIO.",
   "type": "module",
   "main": "dist/server.js",
