@@ -110,16 +110,17 @@ A API responde com **CORS** liberado (`Access-Control-Allow-Origin: *`) e trata 
 
 ## ✨ A novidade: front-end estilo streaming
 
-O próprio servidor também entrega um **front-end em HTML, CSS e JavaScript puros** (também sem framework) que consome a API:
+O próprio servidor também entrega um **front-end em HTML, CSS e JavaScript puros** (também sem framework) que consome a API, com o layout clássico dos apps de streaming:
 
-- **destaque** com o episódio mais recente;
-- **fileiras por categoria** com rolagem horizontal, vindas de `/api/categories`;
-- **busca** por nome de podcast (`/api/podcasts?p=`) e **filtro por categoria**;
-- **detalhes** do episódio numa janela com descrição, duração, data, categorias e o botão "Assistir no YouTube" quando o episódio tem vídeo;
-- **capas tipográficas**: cada podcast tem uma cor sólida própria, e cada episódio ganha uma **onda sonora única**, gerada a partir do id. Ela sobe quando a página carrega e "toca" quando o mouse passa no card;
-- lista de podcasts ao lado do destaque, que funciona como atalho de busca;
-- fontes Bricolage Grotesque (títulos) e Figtree (texto);
+- **destaque em tela cheia** com o episódio mais recente, botões "Ver episódio" e "Todos de {podcast}";
+- **cabeçalho transparente** que fica sólido ao rolar, com atalhos para cada categoria e **busca que se expande** ao clicar na lupa;
+- **fileiras horizontais** ("Lançamentos" e uma por categoria, vindas de `/api/categories`), com setas para avançar e voltar;
+- **miniaturas 16:9 que crescem ao passar o mouse** e mostram podcast, duração e categorias, além do selo "Novo episódio" para os últimos 14 dias;
+- **janela de detalhes** com descrição, data, categorias, o botão "Assistir no YouTube" (quando o episódio tem vídeo) e a **lista de episódios do mesmo podcast**;
+- arte gerada: cada podcast tem sua cor, e cada episódio ganha uma **onda sonora única** criada a partir do id;
 - responsivo, navegável por teclado e respeita "reduzir movimento".
+
+O layout segue as convenções de streaming, mas sem usar marca, logo ou cores de nenhuma plataforma real.
 
 ![Detalhes de um episódio](docs/detalhes.png)
 
