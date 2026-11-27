@@ -5,24 +5,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Podcast Manager · podcasts em vídeo</title>
     <meta name="description" content="Episódios de podcasts em vídeo organizados por categoria." />
+    <meta name="theme-color" content="#F1EEF8" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap"
+    />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
     <header class="topbar">
       <a class="logo" href="/" aria-label="Podcast Manager, início">
-        <span class="logo-mark" aria-hidden="true">◉</span> Podcast<strong>Manager</strong>
+        <span class="logo-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        podcast manager
       </a>
       <form class="search" role="search" id="search-form">
         <label class="sr-only" for="search">Buscar por nome do podcast</label>
-        <input id="search" type="search" placeholder="Buscar podcast…" autocomplete="off" />
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+        <input id="search" type="search" placeholder="Buscar podcast" autocomplete="off" />
       </form>
     </header>
 
     <main>
-      <section class="hero" id="hero" aria-live="polite"></section>
+      <section class="stage" aria-label="Destaque">
+        <article class="feature" id="feature" aria-live="polite"></article>
+        <aside class="shows" aria-labelledby="shows-title">
+          <h2 id="shows-title">Podcasts</h2>
+          <ul id="shows"></ul>
+        </aside>
+      </section>
 
-      <nav class="chips" id="chips" aria-label="Filtrar por categoria"></nav>
+      <nav class="filters" aria-label="Filtrar por categoria">
+        <div class="chips" id="chips"></div>
+      </nav>
 
       <p class="status" id="status" role="status"></p>
 
@@ -30,23 +47,23 @@
     </main>
 
     <dialog class="details" id="details" aria-labelledby="details-title">
-      <div class="details-cover" id="details-cover"></div>
+      <div id="details-cover"></div>
       <div class="details-body">
-        <p class="eyebrow" id="details-podcast"></p>
+        <p class="details-show" id="details-podcast"></p>
         <h2 id="details-title"></h2>
-        <p class="meta" id="details-meta"></p>
+        <p class="details-meta"><span id="details-date"></span><span id="details-duration"></span></p>
         <p id="details-description"></p>
         <ul class="tags" id="details-tags"></ul>
         <div class="details-actions">
-          <a class="button primary" id="details-watch" target="_blank" rel="noopener">▶ Assistir no YouTube</a>
-          <button class="button" id="details-close" type="button">Fechar</button>
+          <a class="button primary" id="details-watch" target="_blank" rel="noopener">Assistir no YouTube</a>
+          <button class="button ghost" id="details-close" type="button">Fechar</button>
         </div>
       </div>
     </dialog>
 
     <footer class="footer">
-      API em Node.js + TypeScript sem frameworks · dados de exemplo fictícios ·
-      <a href="/api/categories">ver JSON</a>
+      <p>API em Node.js e TypeScript, sem frameworks. Os episódios são dados de exemplo.</p>
+      <a href="/api/categories">Ver a resposta da API em JSON</a>
     </footer>
 
     <script src="/app.js" type="module"></script>

@@ -116,7 +116,9 @@ O próprio servidor também entrega um **front-end em HTML, CSS e JavaScript pur
 - **fileiras por categoria** com rolagem horizontal, vindas de `/api/categories`;
 - **busca** por nome de podcast (`/api/podcasts?p=`) e **filtro por categoria**;
 - **detalhes** do episódio numa janela com descrição, duração, data, categorias e o botão "Assistir no YouTube" quando o episódio tem vídeo;
-- capas geradas a partir da cor de cada podcast;
+- **capas tipográficas**: cada podcast tem uma cor sólida própria, e cada episódio ganha uma **onda sonora única**, gerada a partir do id. Ela sobe quando a página carrega e "toca" quando o mouse passa no card;
+- lista de podcasts ao lado do destaque, que funciona como atalho de busca;
+- fontes Bricolage Grotesque (títulos) e Figtree (texto);
 - responsivo, navegável por teclado e respeita "reduzir movimento".
 
 ![Detalhes de um episódio](docs/detalhes.png)
