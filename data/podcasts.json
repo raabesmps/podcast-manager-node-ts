@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pq-101",
+    "podcastName": "Papo de Quintal",
+    "episode": "O dia em que o churrasco virou reunião de condomínio",
+    "description": "Histórias de vizinhança que ninguém pediu, mas todo mundo precisava ouvir.",
+    "durationMinutes": 74,
+    "publishedAt": "2026-10-02",
+    "categories": ["humor"]
+  },
+  {
+    "id": "pq-102",
+    "podcastName": "Papo de Quintal",
+    "episode": "Tia do pavê responde perguntas do público",
+    "description": "É pavê ou pa comê? A tia finalmente explica.",
+    "durationMinutes": 58,
+    "publishedAt": "2026-10-16",
+    "categories": ["humor"]
+  },
+  {
+    "id": "pq-103",
+    "podcastName": "Papo de Quintal",
+    "episode": "Correr a São Silvestre fantasiado: vale a pena?",
+    "description": "Um relato de 15 km, uma fantasia de banana e muitas bolhas.",
+    "durationMinutes": 66,
+    "publishedAt": "2026-11-06",
+    "categories": ["humor", "esporte"]
+  },
+  {
+    "id": "cm-201",
+    "podcastName": "Corpo em Movimento",
+    "episode": "Hipertrofia depois dos 40: o que muda no treino",
+    "description": "Volume, descanso e como não se machucar tentando bater recorde.",
+    "durationMinutes": 92,
+    "publishedAt": "2026-09-18",
+    "categories": ["saúde", "bodybuilder", "esporte"]
+  },
+  {
+    "id": "cm-202",
+    "podcastName": "Corpo em Movimento",
+    "episode": "Sono: o suplemento mais barato que existe",
+    "description": "Por que dormir mal sabota qualquer treino e dieta.",
+    "durationMinutes": 61,
+    "publishedAt": "2026-10-09",
+    "categories": ["saúde", "mentalidade"]
+  },
+  {
+    "id": "cm-203",
+    "podcastName": "Corpo em Movimento",
+    "episode": "Do sedentarismo à primeira maratona em 18 meses",
+    "description": "Um plano realista para quem nunca correu nem para pegar ônibus.",
+    "durationMinutes": 85,
+    "publishedAt": "2026-10-30",
+    "categories": ["esporte", "saúde"]
+  },
+  {
+    "id": "cm-204",
+    "podcastName": "Corpo em Movimento",
+    "episode": "Campeonato de fisiculturismo: bastidores da preparação",
+    "description": "Doze semanas de dieta, bronzeamento e muita ansiedade antes do palco.",
+    "durationMinutes": 103,
+    "publishedAt": "2026-11-20",
+    "categories": ["bodybuilder", "esporte"]
+  },
+  {
+    "id": "ma-301",
+    "podcastName": "Mente Aberta",
+    "episode": "Procrastinação não é preguiça",
+    "description": "O que está por trás de deixar tudo para depois e como sair do ciclo.",
+    "durationMinutes": 49,
+    "publishedAt": "2026-09-25",
+    "categories": ["mentalidade", "saúde"]
+  },
+  {
+    "id": "ma-302",
+    "podcastName": "Mente Aberta",
+    "episode": "Como lidar com críticas sem desmoronar",
+    "description": "Separar o que é feedback útil do que é só barulho.",
+    "durationMinutes": 55,
+    "publishedAt": "2026-10-23",
+    "categories": ["mentalidade", "carreira"]
+  },
+  {
+    "id": "ma-303",
+    "podcastName": "Mente Aberta",
+    "episode": "Hábitos pequenos, mudanças grandes",
+    "description": "Por que começar com dois minutos por dia funciona melhor que uma revolução.",
+    "durationMinutes": 47,
+    "publishedAt": "2026-11-13",
+    "categories": ["mentalidade"]
+  },
+  {
+    "id": "cc-401",
+    "podcastName": "Código & Café",
+    "episode": "Web API sem framework: só o módulo http do Node",
+    "description": "Roteamento, status code e JSON na mão, para entender o que o Express faz por você.",
+    "durationMinutes": 71,
+    "publishedAt": "2026-09-11",
+    "categories": ["programação"]
+  },
+  {
+    "id": "cc-402",
+    "podcastName": "Código & Café",
+    "episode": "Primeiro emprego em tecnologia: portfólio ou certificado?",
+    "description": "O que recrutadores realmente olham numa vaga júnior.",
+    "durationMinutes": 64,
+    "publishedAt": "2026-10-07",
+    "categories": ["carreira", "programação"]
+  },
+  {
+    "id": "cc-403",
+    "podcastName": "Código & Café",
+    "episode": "TypeScript para quem tem medo de tipos",
+    "description": "Começando pelo básico, sem transformar o código numa sopa de genéricos.",
+    "durationMinutes": 58,
+    "publishedAt": "2026-11-04",
+    "categories": ["programação"]
+  },
+  {
+    "id": "cc-404",
+    "podcastName": "Código & Café",
+    "episode": "Burnout em dev: sinais que a gente ignora",
+    "description": "Prazos, plantão e a saúde mental de quem programa.",
+    "durationMinutes": 69,
+    "publishedAt": "2026-11-25",
+    "categories": ["programação", "mentalidade", "saúde"]
+  }
+]
