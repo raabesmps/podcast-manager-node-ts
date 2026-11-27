@@ -15,7 +15,20 @@
   "engines": {
     "node": ">=22.9"
   },
-  "keywords": ["nodejs", "typescript", "web-api", "rest", "dio", "podcast"],
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "web-api",
+    "rest",
+    "dio",
+    "podcast"
+  ],
   "author": "raabesmps",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
 }
